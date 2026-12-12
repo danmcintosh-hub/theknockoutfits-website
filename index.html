@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Knockout Fits</title>
+<meta name="description" content="The Knockout Fits. New songs on the way.">
+<style>
+  :root {
+    --paper: #f4efe6;
+    --ink: #161412;
+    --muted: #6d665c;
+    --accent: #d23a2a;
+    --grid: rgba(22, 20, 18, 0.07);
+  }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; }
+  body {
+    background-color: var(--paper);
+    background-image:
+      linear-gradient(var(--grid) 1px, transparent 1px),
+      linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 18px 18px;
+    color: var(--ink);
+    font: 16px/1.55 "Helvetica Neue", Helvetica, Arial, sans-serif;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 36px 20px;
+  }
+  main {
+    width: 100%;
+    max-width: 460px;
+  }
+  .band {
+    font: 900 clamp(40px, 13vw, 64px)/0.92 "Arial Black", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-transform: uppercase;
+    letter-spacing: -0.02em;
+    margin: 0 0 28px;
+    padding-bottom: 22px;
+    border-bottom: 4px solid var(--ink);
+  }
+  .chain {
+    font: 700 clamp(19px, 5.4vw, 25px)/1.25 "Arial Black", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    text-transform: lowercase;
+    letter-spacing: -0.01em;
+    margin: 0 0 32px;
+  }
+  .chain .joy { color: var(--accent); }
+  p { margin: 0 0 12px; }
+  .soon {
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.12em;
+    font-size: 13px;
+    margin-bottom: 8px;
+  }
+  a { color: var(--ink); }
+  footer {
+    margin-top: 28px;
+    padding-top: 14px;
+    border-top: 1px solid var(--ink);
+    font-size: 13px;
+    color: var(--muted);
+  }
+  footer a { color: var(--muted); }
+</style>
+</head>
+<body>
+  <main>
+    <h1 class="band">The Knockout Fits</h1>
+
+    <p class="chain" aria-label="joy is punk is beauty is punk is hope is punk is anger is punk is devotion is punk is joy is punk">
+      <span class="joy">joy is punk</span> is beauty is punk is hope is punk is anger is punk is devotion is punk is <span class="joy">joy is punk</span>
+    </p>
+
+    <p class="soon">New songs on the way</p>
+    <p>Indie acoustic songs with some dance and folktronica in them, made in a punk spirit.</p>
+
+    <footer>
+      <a href="mailto:hello@theknockoutfits.com">hello@theknockoutfits.com</a>
+    </footer>
+  </main>
+</body>
+</html>
